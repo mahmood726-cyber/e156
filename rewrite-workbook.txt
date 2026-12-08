@@ -122372,3 +122372,7 @@ SUBMITTED: [x]
 PROTOCOL-ONLY NOTE: SYNTHESIS-DOXYPEP (2026-12-08)
 GitHub: https://github.com/mahmood726-cyber/synthesis-doxypep-protocol
 Protocol v2.1 timestamp: aa16a860df2757f75b9108e1eb3fc0278bbb282a / 2026-12-08T14:19:46Z. PubMed and ClinicalTrials.gov/AACT search scope; prior feasibility work disclosed. Local research in progress, human verification pending. No manuscript submission, E156 body or submission-ready status is asserted.
+
+Protocol v2.2 fast-screening amendment published and remote bytes verified: 1b81090d2c89861fa3d6859ae2c9f155a05472f2 (8 December 2026). Two frozen model prompts, dual-exclusion audit and blinded source checking. Protocol documentation only; human verification and manuscript remain pending.
+
+Protocol amendment v2.3 published at bbd50353e73486c8c3fdd0f1276c1f8b232cc688: source-validated registry/publication links add retention; introduced during AI screening before human responses, with original model-only decisions preserved. Research remains unverified and in progress.
