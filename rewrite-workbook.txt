@@ -122367,3 +122367,8 @@ YOUR REWRITE (at most 156 words, 7 sentences):
 
 
 SUBMITTED: [x]
+
+======================================================================
+PROTOCOL-ONLY NOTE: SYNTHESIS-DOXYPEP (2026-12-08)
+GitHub: https://github.com/mahmood726-cyber/synthesis-doxypep-protocol
+Protocol v2.1 timestamp: aa16a860df2757f75b9108e1eb3fc0278bbb282a / 2026-12-08T14:19:46Z. PubMed and ClinicalTrials.gov/AACT search scope; prior feasibility work disclosed. Local research in progress, human verification pending. No manuscript submission, E156 body or submission-ready status is asserted.
